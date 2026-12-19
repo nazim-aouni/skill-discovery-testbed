@@ -1,0 +1,7 @@
+[2026-11-29T11:23:01+00:00] start E006b3 tabular_rl_confirmatory_n5_knowledge_tau2_beta0.01 commit=25ca6b0cd01849bfef00c37721f5b260bb8963c3 dirty=False
+[2026-11-29T11:32:34+00:00] n5_knowledge_rl_tau2.0_beta0.01 seed 0: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.33 valid=1.00 (569.7s)
+[2026-11-29T11:35:54+00:00] n5_knowledge_rl_tau2.0_beta0.01 seed 1: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.35 valid=1.00 (199.9s)
+[2026-11-29T11:39:18+00:00] n5_knowledge_rl_tau2.0_beta0.01 seed 2: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.59 valid=1.00 (203.3s)
+[2026-11-29T11:42:38+00:00] n5_knowledge_rl_tau2.0_beta0.01 seed 3: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.34 valid=1.00 (199.1s)
+[2026-11-29T11:46:02+00:00] n5_knowledge_rl_tau2.0_beta0.01 seed 4: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.52 valid=1.00 (203.6s)
+[2026-11-29T11:46:02+00:00] done in 1380.56 s -> /home/claude/skill_discovery/envs/sorting/experiments/E006b3_tabular_rl_confirmatory_n5_knowledge_tau2_beta0.01__20261129T112301Z

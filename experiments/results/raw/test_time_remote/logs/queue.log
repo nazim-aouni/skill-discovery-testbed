@@ -1,0 +1,25 @@
+[21:30:36] bon_s0_t0.1: started on GPU 0 (started; 1000.0 h left)
+[21:53:16] bon_s0_t0.1: DONE on GPU 0 after 23 min -> exported bon_s0_t0.1.zip
+[21:53:16] bon_s0_t0.1: scoring started (CPU)
+[21:53:16] bon_s0_t0.2: started on GPU 0 (started; 999.6 h left)
+[21:56:07] bon_s0_t0.1: scored -> exports/bon_s0_t0.1_discovery_metrics.csv (zip refreshed)
+[22:17:27] bon_s0_t0.2: DONE on GPU 0 after 24 min -> exported bon_s0_t0.2.zip
+[22:17:27] bon_s0_t0.2: scoring started (CPU)
+[22:17:27] bon_s0_t0.3: started on GPU 0 (started; 999.2 h left)
+[22:20:17] bon_s0_t0.2: scored -> exports/bon_s0_t0.2_discovery_metrics.csv (zip refreshed)
+[22:42:47] bon_s0_t0.3: DONE on GPU 0 after 25 min -> exported bon_s0_t0.3.zip
+[22:42:47] bon_s0_t0.3: scoring started (CPU)
+[22:42:47] bon_s0_t0.4: started on GPU 0 (started; 998.8 h left)
+[22:45:38] bon_s0_t0.3: scored -> exports/bon_s0_t0.3_discovery_metrics.csv (zip refreshed)
+[23:08:38] bon_s0_t0.4: DONE on GPU 0 after 26 min -> exported bon_s0_t0.4.zip
+[23:08:38] bon_s0_t0.4: scoring started (CPU)
+[23:08:38] bon_s0_t0.5: started on GPU 0 (started; 998.4 h left)
+[23:11:18] bon_s0_t0.4: scored -> exports/bon_s0_t0.4_discovery_metrics.csv (zip refreshed)
+[23:34:18] bon_s0_t0.5: DONE on GPU 0 after 26 min -> exported bon_s0_t0.5.zip
+[23:34:18] bon_s0_t0.5: scoring started (CPU)
+[23:34:18] bon_s0_t0.6: started on GPU 0 (started; 997.9 h left)
+[23:37:19] bon_s0_t0.5: scored -> exports/bon_s0_t0.5_discovery_metrics.csv (zip refreshed)
+[00:04:29] bon_s0_t0.6: DONE on GPU 0 after 30 min -> exported bon_s0_t0.6.zip
+[00:04:29] bon_s0_t0.6: scoring started (CPU)
+[00:04:29] bon_s0_t0.7: started on GPU 0 (started; 997.4 h left)
+[00:07:19] bon_s0_t0.6: scored -> exports/bon_s0_t0.6_discovery_metrics.csv (zip refreshed)

@@ -1,0 +1,19 @@
+seed: 0
+checkpoint: models/weights/imit_M_s0/model.pt
+precision: auto
+eval_batch: 128
+sample:
+- n: 6
+  split: all
+  N: 128
+  tau: 1.5
+- n: 8
+  split: heldout
+  count: 200
+  N: 128
+  tau: 1.5
+- n: 12
+  split: heldout
+  count: 200
+  N: 128
+  tau: 1.5

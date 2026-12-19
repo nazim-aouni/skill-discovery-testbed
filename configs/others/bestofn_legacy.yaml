@@ -1,0 +1,10 @@
+# N2: best-of-N sampling from an N1 checkpoint (model-relative reachability).
+seed: 0
+checkpoint: REPLACE
+cost_model: cmp+writes
+phi: inverse
+t_max: {4: 40, 5: 60, 6: 80, 7: 100, 8: 120}
+eval_batch: 256
+sample:
+  - {n: 5, N: 1024, tau: 1.0, count: 40}
+  - {n: 5, N: 1024, tau: 1.5, count: 40}

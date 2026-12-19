@@ -1,0 +1,5 @@
+[2026-12-06T21:30:38] command=bestofn device=cuda new run (sd_neural 2.0)
+[2026-12-06T21:38:51] best-of-N n=6 N=128 tau=0.1: 720 inputs (492s)
+[2026-12-06T21:43:07] best-of-N n=8 N=128 tau=0.1: 200 inputs (256s)
+[2026-12-06T21:53:12] best-of-N n=12 N=128 tau=0.1: 200 inputs (604s)
+[2026-12-06T21:53:12] DONE

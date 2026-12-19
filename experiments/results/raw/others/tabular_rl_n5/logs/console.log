@@ -1,0 +1,12 @@
+[2026-11-29T10:16:25+00:00] start E006b tabular_rl_confirmatory_n5 commit=ac04d89dd68ea887f8b6b75e5f21090e011bf13c dirty=False
+[2026-11-29T10:16:28+00:00] n5_history_imitation_only seed 0: R=0.05919 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (0.5s)
+[2026-11-29T10:18:04+00:00] n5_history_rl_tau1.0_beta0.0 seed 0: R=0.06252 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (96.4s)
+[2026-11-29T10:19:31+00:00] n5_history_rl_tau1.0_beta0.0 seed 1: R=0.05892 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (86.9s)
+[2026-11-29T10:20:52+00:00] n5_history_rl_tau1.0_beta0.0 seed 2: R=0.06165 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (81.2s)
+[2026-11-29T10:22:09+00:00] n5_history_rl_tau1.0_beta0.0 seed 3: R=0.05892 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (76.8s)
+[2026-11-29T10:23:23+00:00] n5_history_rl_tau1.0_beta0.0 seed 4: R=0.06252 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (73.8s)
+[2026-11-29T10:25:08+00:00] n5_history_rl_tau1.0_beta0.01 seed 0: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (105.3s)
+[2026-11-29T10:26:53+00:00] n5_history_rl_tau1.0_beta0.01 seed 1: R=0.05892 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (105.1s)
+[2026-11-29T10:28:34+00:00] n5_history_rl_tau1.0_beta0.01 seed 2: R=0.06165 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (100.7s)
+[2026-11-29T10:30:15+00:00] n5_history_rl_tau1.0_beta0.01 seed 3: R=0.06080 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (100.7s)
+[2026-11-29T10:31:57+00:00] n5_history_rl_tau1.0_beta0.01 seed 4: R=0.06252 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (102.0s)

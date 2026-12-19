@@ -1,0 +1,19 @@
+[2026-12-08T11:26:08] command=bestofn device=cuda new run (sd_neural 2.0)
+[2026-12-08T12:17:43] command=bestofn device=cuda RESUMED (sd_neural 2.0)
+[2026-12-08T12:17:45] FAILED: AcceleratorError("CUDA error: unknown error\nSearch for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\n")
+[2026-12-08T12:17:45] Traceback (most recent call last):
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\neural\sd_neural.py", line 769, in main
+    COMMANDS[args.command](cfg, out, device, log)
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\neural\sd_neural.py", line 686, in cmd_bestofn
+    ops = rollout(model, vocab, [x] * k, n, 0, device, tau, False, t_max_for(n, cfg["t_max"]), gen,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Nazne\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\neural\sd_neural.py", line 273, in rollout
+    choice = torch.multinomial(torch.softmax(lg / tau, -1), 1, generator=gen).squeeze(-1)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+
+

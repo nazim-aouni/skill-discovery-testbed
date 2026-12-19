@@ -1,0 +1,43 @@
+id: tabular_rl_composition
+name: tabular_rl_composition
+experiment: tabular_rl
+seed: 20261130
+cost_model: cmp+writes
+phi: inverse
+epsilon: 0.1
+gamma: 0.5
+smoothing: 0.01
+lr: 0.5
+t_max:
+  4: 40
+  5: 60
+  6: 80
+log_every: 10000
+question: 'Composition-only control (preregistered): RL with r_ctrl = 1[y = seq_m(bubble,
+  insertion)(x)], m fixed per n. If the hybrid is learned, its outputs must be classified
+  inside Cl_1 (dist_1 = 0).'
+runs:
+- name: n4_history_control
+  n: 4
+  state: history
+  init: imitation
+  tau: 1.0
+  beta: 0.0
+  episodes: 100000
+  seeds:
+  - 0
+  - 1
+  - 2
+  target: composition_control
+- name: n4_knowledge_control
+  n: 4
+  state: knowledge
+  init: imitation
+  tau: 1.0
+  beta: 0.0
+  episodes: 100000
+  seeds:
+  - 0
+  - 1
+  - 2
+  target: composition_control

@@ -1,0 +1,46 @@
+# N1 v2: imitation of the four experts, Transformer M (~4.8M parameters), comparison-oracle mode.
+# Train n = 4..12 (n_max = 12); IID test = held-out order types of training lengths; OOD test = n in {16, 24}.
+# Run: python models/training/sd_neural.py imitate --config configs/main_experiments/imitate_transformer.yaml --out <run_dir>
+# Re-running the same command on an unfinished <run_dir> resumes it (the neural model implementation).
+seed: 0
+experts: [bubble, insertion, selection, merge]
+cost_model: cmp+writes
+phi: inverse
+n_abs: 24                      # cells per region: largest evaluated n (index-shift augmentation, D20)
+t_max: {coef: 1.25, min: 40}   # operation budget per episode: max(40, ceil(1.25 n^2))
+precision: auto                # bf16 on Ampere+ (RTX 30xx), fp16 + grad scaler on T4/P100, fp32 on CPU
+data:
+  shift_augment: true          # array placed at a random cell offset b ~ U{0..n_abs-n} per training sequence
+  train:                       # disjoint train / held-out order types per length (D21)
+    4:  {mode: all}
+    5:  {mode: all}
+    6:  {mode: fraction, train: 0.8}   # 576 train, 144 held out
+    7:  {mode: fraction, train: 0.8}   # 4032 train, 1008 held out
+    8:  {mode: sample, train: 10000, heldout: 1000}
+    9:  {mode: sample, train: 10000, heldout: 1000}
+    10: {mode: sample, train: 10000, heldout: 1000}
+    11: {mode: sample, train: 10000, heldout: 1000}
+    12: {mode: sample, train: 10000, heldout: 1000}
+model: {d: 256, layers: 6, heads: 8, dropout: 0.0, rope_base: 10000}
+train:
+  steps: 6000                  # ~3.5 epochs over ~219k sequences at batch 128
+  batch: 128                   # sequences per optimizer step
+  micro_batch: 32              # sequences per forward pass (gradient accumulation = batch / micro_batch)
+  lr: 0.0006
+  weight_decay: 0.01
+  warmup: 0.05
+  log_every: 100
+  ckpt_minutes: 15
+eval_batch: 128
+eval_shift: 0
+eval:
+  - {name: n4_all,  n: 4,  split: all}                 # all order types: exact benchmarks (n <= 6)
+  - {name: n5_all,  n: 5,  split: all}
+  - {name: n6_all,  n: 6,  split: all}
+  - {name: n6_iid,  n: 6,  split: heldout}             # never trained on
+  - {name: n7_iid,  n: 7,  split: heldout}
+  - {name: n8_iid,  n: 8,  split: heldout}
+  - {name: n10_iid, n: 10, split: heldout}
+  - {name: n12_iid, n: 12, split: heldout}
+  - {name: n16_ood, n: 16, split: ood, count: 1000, batch: 64}
+  - {name: n24_ood, n: 24, split: ood, count: 500,  batch: 32}

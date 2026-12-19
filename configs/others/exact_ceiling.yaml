@@ -1,0 +1,14 @@
+id: exact_ceiling
+name: exact_ceiling
+experiment: exact_ceiling
+question: >
+  Exactly over all order types: what are the closure benchmarks R*_hind
+  (Definition 4, hindsight selector) and R*_obs (selector restricted to n, D14),
+  how do the hidden algorithms compare with them, and what is the best expected
+  reward of ANY comparison-oracle policy (R_opt)? Useful discovery is possible
+  for some learner iff R_opt > R*_obs.
+seed: 0
+n_values: [4, 5, 6]
+cost_models: [comparisons, cmp+writes]
+phi: inverse
+hidden: [quick_lomuto, quick_hoare, heap, shell]

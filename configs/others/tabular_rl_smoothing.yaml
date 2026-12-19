@@ -1,0 +1,107 @@
+id: tabular_rl_smoothing
+name: tabular_rl_smoothing
+experiment: tabular_rl
+question: 'Exploratory (not confirmatory): effect of the imitation-prior smoothing
+  lambda (how much mass the prior leaves outside the closure), a longer budget, and
+  timing at n=5.'
+seed: 20261129
+cost_model: cmp+writes
+phi: inverse
+epsilon: 0.1
+gamma: 0.5
+smoothing: 0.01
+lr: 0.5
+t_max:
+  4: 40
+  5: 60
+  6: 80
+log_every: 10000
+runs:
+- name: n4_imit_lam0.1_tau1.0_beta0.0
+  n: 4
+  init: imitation
+  tau: 1.0
+  beta: 0.0
+  episodes: 100000
+  seeds:
+  - 0
+  smoothing: 0.1
+- name: n4_imit_lam0.1_tau1.0_beta0.01
+  n: 4
+  init: imitation
+  tau: 1.0
+  beta: 0.01
+  episodes: 100000
+  seeds:
+  - 0
+  smoothing: 0.1
+- name: n4_imit_lam0.1_tau2.0_beta0.0
+  n: 4
+  init: imitation
+  tau: 2.0
+  beta: 0.0
+  episodes: 100000
+  seeds:
+  - 0
+  smoothing: 0.1
+- name: n4_imit_lam0.1_tau2.0_beta0.01
+  n: 4
+  init: imitation
+  tau: 2.0
+  beta: 0.01
+  episodes: 100000
+  seeds:
+  - 0
+  smoothing: 0.1
+- name: n4_imit_lam0.3_tau1.0_beta0.0
+  n: 4
+  init: imitation
+  tau: 1.0
+  beta: 0.0
+  episodes: 100000
+  seeds:
+  - 0
+  smoothing: 0.3
+- name: n4_imit_lam0.3_tau1.0_beta0.01
+  n: 4
+  init: imitation
+  tau: 1.0
+  beta: 0.01
+  episodes: 100000
+  seeds:
+  - 0
+  smoothing: 0.3
+- name: n4_imit_lam0.3_tau2.0_beta0.0
+  n: 4
+  init: imitation
+  tau: 2.0
+  beta: 0.0
+  episodes: 100000
+  seeds:
+  - 0
+  smoothing: 0.3
+- name: n4_imit_lam0.3_tau2.0_beta0.01
+  n: 4
+  init: imitation
+  tau: 2.0
+  beta: 0.01
+  episodes: 100000
+  seeds:
+  - 0
+  smoothing: 0.3
+- name: n4_imit_lam0.01_tau2.0_beta0.0_long
+  n: 4
+  init: imitation
+  tau: 2.0
+  beta: 0.0
+  episodes: 300000
+  seeds:
+  - 0
+- name: n5_imit_lam0.01_tau1.0_beta0.0
+  n: 5
+  init: imitation
+  tau: 1.0
+  beta: 0.0
+  episodes: 100000
+  seeds:
+  - 0

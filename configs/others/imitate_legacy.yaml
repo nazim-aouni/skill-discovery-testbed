@@ -1,0 +1,16 @@
+# N1: imitation of the four experts, comparison-oracle mode.
+seed: 0
+experts: [bubble, insertion, selection, merge]
+train_n: [4, 5, 6]
+train_count: {}            # empty: all order types for each n
+cost_model: cmp+writes
+phi: inverse
+t_max: {4: 40, 5: 60, 6: 80, 7: 100, 8: 120}
+model: {d: 128, layers: 4, heads: 4, block: 256, dropout: 0.0}
+train: {steps: 4000, batch: 128, lr: 0.0006, weight_decay: 0.01, log_every: 200}
+eval_batch: 240
+eval:
+  - {name: n4_all, n: 4}
+  - {name: n5_all, n: 5}
+  - {name: n6_all, n: 6}
+  - {name: n7_offsupport, n: 7, count: 300}

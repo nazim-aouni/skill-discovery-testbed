@@ -1,0 +1,1 @@
+Terminated manually at 2026-11-29T10:16:11Z after 8 of 10 runs: memory use 54% (tabular table of the 300k-episode tau=2 run). Partial results only in logs/run.log; no results/ tables were written.

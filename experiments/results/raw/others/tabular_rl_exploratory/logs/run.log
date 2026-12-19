@@ -1,0 +1,10 @@
+[2026-11-29T09:46:52+00:00] start E005 tabular_rl_exploratory commit=0d915ab8ccfcf175cd6567849463310b1b253572 dirty=False
+[2026-11-29T09:47:32+00:00] n4_imitation_tau1.0_beta0.0 seed 0: R=0.09967 obs=0.09620 opt=0.11353 cov1=0.00 valid=1.00 (40.4s)
+[2026-11-29T09:48:25+00:00] n4_imitation_tau1.0_beta0.01 seed 0: R=0.09620 obs=0.09620 opt=0.11353 cov1=0.00 valid=1.00 (52.6s)
+[2026-11-29T09:49:13+00:00] n4_imitation_tau2.0_beta0.0 seed 0: R=0.09967 obs=0.09620 opt=0.11353 cov1=0.00 valid=1.00 (47.8s)
+[2026-11-29T09:50:15+00:00] n4_imitation_tau2.0_beta0.01 seed 0: R=0.09620 obs=0.09620 opt=0.11353 cov1=0.00 valid=1.00 (62.9s)
+[2026-11-29T09:53:06+00:00] n4_uniform_tau1.0_beta0.0 seed 0: R=0.00085 obs=0.09620 opt=0.11353 cov1=0.04 valid=0.04 (170.7s)
+[2026-11-29T09:55:31+00:00] n4_uniform_tau1.0_beta0.01 seed 0: R=0.08268 obs=0.09620 opt=0.11353 cov1=0.08 valid=0.83 (145.0s)
+[2026-11-29T09:57:54+00:00] n4_uniform_tau2.0_beta0.0 seed 0: R=0.00073 obs=0.09620 opt=0.11353 cov1=0.04 valid=0.04 (142.7s)
+[2026-11-29T10:00:49+00:00] n4_uniform_tau2.0_beta0.01 seed 0: R=0.03343 obs=0.09620 opt=0.11353 cov1=0.04 valid=0.21 (175.3s)
+[2026-11-29T10:00:50+00:00] done in 838.32 s -> /home/claude/skill_discovery/envs/sorting/experiments/E005_tabular_rl_exploratory__20261129T094652Z

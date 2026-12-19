@@ -1,0 +1,7 @@
+[2026-11-29T00:47:11+00:00] start E002 feasibility commit=dd8006001c3ceaf4b60fde264a281540ded7479e dirty=True
+[2026-11-29T00:47:18+00:00] E002 n=6: 300 inputs, depths [0, 1], 7.7s
+[2026-11-29T00:47:38+00:00] E002 n=8: 300 inputs, depths [0, 1], 19.6s
+[2026-11-29T00:48:59+00:00] E002 n=12: 300 inputs, depths [0, 1], 80.4s
+[2026-11-29T00:52:53+00:00] E002 n=16: 300 inputs, depths [0, 1], 234.5s
+[2026-11-29T00:52:54+00:00] E002 n=24: 300 inputs, depths [0], 1.2s
+[2026-11-29T00:52:55+00:00] done in 344.32 s -> /home/claude/skill_discovery/envs/sorting/experiments/E002_feasibility__20261129T004711Z

@@ -1,0 +1,14 @@
+id: E002
+name: feasibility
+experiment: feasibility
+question: >
+  For each hidden algorithm and cost model, is useful discovery possible at all,
+  i.e. is Delta_max = E[(r(sigma) - max over Cl_d r)_+] > 0?
+seed: 20261129
+n_values: [6, 8, 12, 16, 24]
+num_inputs: 300
+depths: [0, 1]
+max_n_depth1: 16
+cost_models: [comparisons, writes, cmp+writes]
+phi: inverse
+hidden: [quick_lomuto, quick_hoare, heap, shell]

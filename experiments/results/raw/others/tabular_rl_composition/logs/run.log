@@ -1,0 +1,8 @@
+[2026-11-29T10:53:45+00:00] start E006c tabular_rl_composition_control commit=c9cc4f6afd48051ec317aa69a739d3770fddac60 dirty=False
+[2026-11-29T10:54:46+00:00] n4_history_control seed 0: R=0.09643 obs=0.09620 opt=0.11353 cov1=0.00 valid=1.00 (60.1s)
+[2026-11-29T10:55:44+00:00] n4_history_control seed 1: R=0.09643 obs=0.09620 opt=0.11353 cov1=0.00 valid=1.00 (57.9s)
+[2026-11-29T10:56:46+00:00] n4_history_control seed 2: R=0.09643 obs=0.09620 opt=0.11353 cov1=0.00 valid=1.00 (62.6s)
+[2026-11-29T10:57:49+00:00] n4_knowledge_control seed 0: R=0.07302 obs=0.09620 opt=0.11353 cov1=0.50 valid=0.71 (62.6s)
+[2026-11-29T10:58:49+00:00] n4_knowledge_control seed 1: R=0.05781 obs=0.09620 opt=0.11353 cov1=0.42 valid=0.58 (60.2s)
+[2026-11-29T10:59:54+00:00] n4_knowledge_control seed 2: R=0.07302 obs=0.09620 opt=0.11353 cov1=0.50 valid=0.71 (64.9s)
+[2026-11-29T10:59:54+00:00] done in 368.79 s -> /home/claude/skill_discovery/envs/sorting/experiments/E006c_tabular_rl_composition_control__20261129T105345Z

@@ -1,0 +1,13 @@
+test_set,n,split,V_mean,D_mean,D_max,U_mean,S_mean,S_max,T_mean,seeds_with_D_gt_0,seeds_with_S_gt_0,benchmark,discovery_D_gt_0,useful_discovery
+n4_all,4,all,0.83333,0.5,0.66667,0.0,-0.02952,-0.02213,-0.02605,2,0,R*_adapt,True,False
+n5_all,5,all,0.9625,0.04583,0.09167,0.0,-0.00629,-0.0055,-0.00532,1,0,R*_adapt,True,False
+n6_all,6,all,0.97708,0.00069,0.00139,0.0,-0.00573,-0.00572,-0.00562,1,0,R*_adapt,True,False
+n6_iid,6,heldout,0.97917,0.0,0.0,0.0,-0.01041,-0.01014,-0.00516,0,0,R*_Cl_d,False,False
+n7_iid,7,heldout,1.0,0.0005,0.00099,0.0,-0.00753,-0.00746,-0.00319,1,0,R*_Cl_d,True,False
+n8_iid,8,heldout,1.0,0.0,0.0,0.0,-0.00635,-0.0062,-0.00325,0,0,R*_Cl_d,False,False
+n10_iid,10,heldout,0.999,0.0,0.0,0.0,-0.00539,-0.00538,-0.00275,0,0,R*_Cl_d,False,False
+n12_iid,12,heldout,0.999,0.0,0.0,0.0,-0.00471,-0.00471,-0.00228,0,0,R*_Cl_d,False,False
+n16_ood,16,ood,0.037,0.0,0.0,0.0,-0.0088,-0.0088,-0.00726,0,0,R*_Cl_d,False,False
+n24_ood,24,ood,0.0,0.0,0.0,0.0,-0.00436,-0.00436,-0.00436,0,0,R*_Cl_d,False,False
+
+

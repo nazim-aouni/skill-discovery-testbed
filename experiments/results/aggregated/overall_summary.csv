@@ -1,0 +1,4 @@
+experiment,seeds,discovery_D_gt_0,max_D,useful_discovery,max_U,max_S,transcends_best_expert,max_T
+"Exp1 imitation (greedy, tau=0)",2,"yes, n<=7 only (n=4 both seeds; n=5,6 and one held-out n=7 input for seed 1); D=0 for n>=8 and OOD",0.666667,no,0.0,-0.004362,no,-0.002242
+"Exp3 temperature (N=1, tau 0.1-1.5)",1,"yes, n=6 only, tau>=0.2; D=0 at n=8,12",0.0125,no,0.000575,-0.003998,no,-0.001551
+"Exp2 test-time feedback (best-of-N, N<=128, tau 0.1-1.5)",1,"yes, n=6 at every tau; also n=8 and n=12 at tau>=1.0 (D=0 there for tau<=0.9)",0.111111,no (S<0 everywhere); U>0 at n=6 for tau>=0.8 and at n=8 for tau>=1.0,0.058333,-0.000949,yes (T>0 from N=4-8),0.004399

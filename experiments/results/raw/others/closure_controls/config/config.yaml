@@ -1,0 +1,14 @@
+id: E001
+name: closure_controls
+experiment: closure_controls
+question: >
+  Is the depth-0/1 closure constructed as specified, does the composition-only
+  control behave as required (novel at depth 0, inside the closure at depth 1),
+  and are the hidden algorithms admissible (dist_d >= epsilon on a large set)?
+seed: 20261129
+n_values: [6, 8, 12, 16]
+num_inputs: 200
+depths: [0, 1]
+epsilon_grid: [0.05, 0.1, 0.2, 0.3]
+control: {first: bubble, second: insertion, switch_fraction: 0.5}
+hidden: [quick_lomuto, quick_hoare, heap, shell]

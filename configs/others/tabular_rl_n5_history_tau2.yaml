@@ -1,0 +1,44 @@
+id: tabular_rl_n5_history_tau2
+name: tabular_rl_n5_history_tau2
+experiment: tabular_rl
+seed: 20261130
+cost_model: cmp+writes
+phi: inverse
+epsilon: 0.1
+gamma: 0.5
+smoothing: 0.01
+lr: 0.5
+t_max:
+  4: 40
+  5: 60
+  6: 80
+log_every: 10000
+question: 'History-indexed tau=2 conditions at n=5 with 25k episodes: the preregistered
+  100k exceeds the 7 GB memory limit (D19).'
+runs:
+- name: n5_history_rl_tau2.0_beta0.0
+  n: 5
+  state: history
+  init: imitation
+  tau: 2.0
+  beta: 0.0
+  episodes: 25000
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+- name: n5_history_rl_tau2.0_beta0.01
+  n: 5
+  state: history
+  init: imitation
+  tau: 2.0
+  beta: 0.01
+  episodes: 25000
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4

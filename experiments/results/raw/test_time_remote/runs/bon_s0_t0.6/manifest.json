@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-06T23:34:24",
+  "sd_neural_version": "2.0",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "config": {
+    "seed": 0,
+    "checkpoint": "/content/code/sorting/experiments/E008_exp1_imitation_only__20261204T163802Z/models/imit_M_s0/model.pt",
+    "precision": "auto",
+    "eval_batch": 256,
+    "sample": [
+      {
+        "n": 6,
+        "split": "all",
+        "N": 128,
+        "tau": 0.6
+      },
+      {
+        "n": 8,
+        "split": "heldout",
+        "count": 200,
+        "N": 128,
+        "tau": 0.6
+      },
+      {
+        "n": 12,
+        "split": "heldout",
+        "count": 200,
+        "N": 128,
+        "tau": 0.6
+      }
+    ]
+  }
+}

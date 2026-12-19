@@ -1,0 +1,1 @@
+Killed by the out-of-memory killer at about 10:32 UTC (kernel log: python3, 5.8 GB resident) during n5_history_rl_tau2.0_beta0.0 seed 0, after 11 completed runs. See DECISIONS.md D19. Completed results are in logs/console.log only.

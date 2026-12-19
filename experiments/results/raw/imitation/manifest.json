@@ -1,0 +1,29 @@
+{
+  "experiment": "E008 exp1_imitation_only",
+  "question": "H1: does imitation alone (greedy decoding) produce skill discovery / useful skill discovery?",
+  "source": "Kaggle run of neural/kaggle_train.ipynb, jobs imit_M_s0 and imit_M_s1 (2026-12-04 16:38-16:56 local)",
+  "code": "sd_neural 2.0; metrics: sortenv/discovery_metrics.py (Settings defaults)",
+  "hardware": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "seeds": [
+    0,
+    1
+  ],
+  "metric_settings": {
+    "eps": 0.1,
+    "delta": 0.05,
+    "gamma": 0.5,
+    "cost_model": "cmp+writes",
+    "depth": "1 (0 for n>16)",
+    "decoding": "greedy (tau=0, N=1)"
+  },
+  "layout": {
+    "models/imit_M_s*/model.pt": "weights (load with sd_neural.load_policy)",
+    "models/imit_M_s*/splits.json.gz": "train/held-out/OOD inputs",
+    "results/eval_final_imit_M_s*.json": "greedy trajectories per test input",
+    "analysis/discovery_metrics.csv": "V, D, U, S, T per set",
+    "analysis/expert_match.csv": "exact-match rate to each expert, output lengths",
+    "analysis/legacy_scores_*.csv": "scripts/score_neural.py output from Kaggle",
+    "report/report.md": "results and conclusions"
+  }
+}

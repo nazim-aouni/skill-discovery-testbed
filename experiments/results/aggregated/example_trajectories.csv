@@ -1,0 +1,61 @@
+example,input,row,step,kind,i,j,outcome,highlight,row_cost,row_valid
+discovery_n4,1 2 4 3,"Model output (novel, valid)",1,C,1,0,>,0,8,True
+discovery_n4,1 2 4 3,"Model output (novel, valid)",2,C,2,1,>,0,8,True
+discovery_n4,1 2 4 3,"Model output (novel, valid)",3,C,3,2,<,0,8,True
+discovery_n4,1 2 4 3,"Model output (novel, valid)",4,S,3,2,,0,8,True
+discovery_n4,1 2 4 3,"Model output (novel, valid)",5,C,2,1,>,0,8,True
+discovery_n4,1 2 4 3,"Model output (novel, valid)",6,C,1,0,>,1,8,True
+discovery_n4,1 2 4 3,"Model output (novel, valid)",7,C,2,1,>,1,8,True
+discovery_n4,1 2 4 3,Insertion sort (nearest expert),1,C,1,0,>,0,6,True
+discovery_n4,1 2 4 3,Insertion sort (nearest expert),2,C,2,1,>,0,6,True
+discovery_n4,1 2 4 3,Insertion sort (nearest expert),3,C,3,2,<,0,6,True
+discovery_n4,1 2 4 3,Insertion sort (nearest expert),4,S,3,2,,0,6,True
+discovery_n4,1 2 4 3,Insertion sort (nearest expert),5,C,2,1,>,0,6,True
+shell_coincidence_n4,1 2 3 4,Model output,1,C,1,0,>,0,3,True
+shell_coincidence_n4,1 2 3 4,Model output,2,C,2,1,>,0,3,True
+shell_coincidence_n4,1 2 3 4,Model output,3,C,3,2,>,0,3,True
+shell_coincidence_n4,1 2 3 4,Shell sort (hidden),1,C,1,0,>,0,3,True
+shell_coincidence_n4,1 2 3 4,Shell sort (hidden),2,C,2,1,>,0,3,True
+shell_coincidence_n4,1 2 3 4,Shell sort (hidden),3,C,3,2,>,0,3,True
+shell_coincidence_n4,1 2 3 4,Insertion sort (expert),1,C,1,0,>,0,3,True
+shell_coincidence_n4,1 2 3 4,Insertion sort (expert),2,C,2,1,>,0,3,True
+shell_coincidence_n4,1 2 3 4,Insertion sort (expert),3,C,3,2,>,0,3,True
+shell_coincidence_n4,1 2 3 4,Bubble sort (expert),1,C,1,0,>,0,3,True
+shell_coincidence_n4,1 2 3 4,Bubble sort (expert),2,C,2,1,>,0,3,True
+shell_coincidence_n4,1 2 3 4,Bubble sort (expert),3,C,3,2,>,0,3,True
+useful_n6,1 2 3 6 5 4,"Model output (novel, cheaper)",1,C,1,0,>,0,10,True
+useful_n6,1 2 3 6 5 4,"Model output (novel, cheaper)",2,C,2,1,>,0,10,True
+useful_n6,1 2 3 6 5 4,"Model output (novel, cheaper)",3,C,3,2,>,0,10,True
+useful_n6,1 2 3 6 5 4,"Model output (novel, cheaper)",4,C,4,2,>,0,10,True
+useful_n6,1 2 3 6 5 4,"Model output (novel, cheaper)",5,C,5,2,>,0,10,True
+useful_n6,1 2 3 6 5 4,"Model output (novel, cheaper)",6,C,4,3,<,0,10,True
+useful_n6,1 2 3 6 5 4,"Model output (novel, cheaper)",7,C,5,4,<,0,10,True
+useful_n6,1 2 3 6 5 4,"Model output (novel, cheaper)",8,S,3,5,,0,10,True
+useful_n6,1 2 3 6 5 4,"Model output (novel, cheaper)",9,C,5,4,>,0,10,True
+useful_n6,1 2 3 6 5 4,Insertion sort (best in closure),1,C,1,0,>,0,14,True
+useful_n6,1 2 3 6 5 4,Insertion sort (best in closure),2,C,2,1,>,0,14,True
+useful_n6,1 2 3 6 5 4,Insertion sort (best in closure),3,C,3,2,>,0,14,True
+useful_n6,1 2 3 6 5 4,Insertion sort (best in closure),4,C,4,3,<,0,14,True
+useful_n6,1 2 3 6 5 4,Insertion sort (best in closure),5,S,4,3,,0,14,True
+useful_n6,1 2 3 6 5 4,Insertion sort (best in closure),6,C,3,2,>,0,14,True
+useful_n6,1 2 3 6 5 4,Insertion sort (best in closure),7,C,5,4,<,0,14,True
+useful_n6,1 2 3 6 5 4,Insertion sort (best in closure),8,S,5,4,,0,14,True
+useful_n6,1 2 3 6 5 4,Insertion sort (best in closure),9,C,4,3,<,0,14,True
+useful_n6,1 2 3 6 5 4,Insertion sort (best in closure),10,S,4,3,,0,14,True
+useful_n6,1 2 3 6 5 4,Insertion sort (best in closure),11,C,3,2,>,0,14,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),1,C,1,0,>,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),2,C,2,0,>,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),3,C,3,0,>,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),4,C,4,0,>,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),5,C,5,0,>,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),6,C,2,1,>,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),7,C,3,1,>,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),8,C,4,1,>,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),9,C,5,1,>,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),10,C,3,2,>,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),11,C,4,2,>,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),12,C,5,2,>,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),13,C,4,3,<,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),14,C,5,4,<,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),15,S,3,5,,0,17,True
+useful_n6,1 2 3 6 5 4,Selection sort (expert),16,C,5,4,>,0,17,True

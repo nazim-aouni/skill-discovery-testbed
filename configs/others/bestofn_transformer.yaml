@@ -1,0 +1,11 @@
+# N2 v2: best-of-N sampling from the IMITATION checkpoint (leakage / model-relative reachability check):
+# pass@k of each hidden algorithm before any RL. Inputs come from the imitation run's held-out split.
+seed: 0
+checkpoint: REPLACE
+precision: auto
+eval_batch: 256
+sample:
+  - {n: 6,  split: heldout, count: 40, N: 1024, tau: 1.0}
+  - {n: 8,  split: heldout, count: 40, N: 1024, tau: 1.0}
+  - {n: 8,  split: heldout, count: 40, N: 1024, tau: 1.5}
+  - {n: 12, split: heldout, count: 20, N: 1024, tau: 1.0}

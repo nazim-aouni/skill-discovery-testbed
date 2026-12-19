@@ -1,0 +1,6 @@
+[2026-11-29T00:43:25+00:00] start E001 closure_controls commit=dd8006001c3ceaf4b60fde264a281540ded7479e dirty=True
+[2026-11-29T00:43:30+00:00] E001 n=6: 200 inputs in 5.5s
+[2026-11-29T00:43:44+00:00] E001 n=8: 200 inputs in 13.9s
+[2026-11-29T00:44:38+00:00] E001 n=12: 200 inputs in 53.6s
+[2026-11-29T00:47:10+00:00] E001 n=16: 200 inputs in 152.5s
+[2026-11-29T00:47:10+00:00] done in 225.56 s -> /home/claude/skill_discovery/envs/sorting/experiments/E001_closure_controls__20261129T004325Z

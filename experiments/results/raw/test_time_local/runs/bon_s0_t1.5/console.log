@@ -1,0 +1,41 @@
+[2026-12-08T11:25:49] command=bestofn device=cuda new run (sd_neural 2.0)
+[2026-12-08T11:25:50] FAILED: AcceleratorError("CUDA error: out of memory\nSearch for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\n")
+[2026-12-08T11:25:51] Traceback (most recent call last):
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\neural\sd_neural.py", line 769, in main
+    COMMANDS[args.command](cfg, out, device, log)
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\neural\sd_neural.py", line 686, in cmd_bestofn
+    ops = rollout(model, vocab, [x] * k, n, 0, device, tau, False, t_max_for(n, cfg["t_max"]), gen,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Nazne\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\neural\sd_neural.py", line 269, in rollout
+    lg = logits.float().masked_fill(~torch.from_numpy(legal).to(device), float("-inf"))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+
+
+Traceback (most recent call last):
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\neural\sd_neural.py", line 785, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\neural\sd_neural.py", line 769, in main
+    COMMANDS[args.command](cfg, out, device, log)
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\neural\sd_neural.py", line 686, in cmd_bestofn
+    ops = rollout(model, vocab, [x] * k, n, 0, device, tau, False, t_max_for(n, cfg["t_max"]), gen,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Nazne\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\neural\sd_neural.py", line 269, in rollout
+    lg = logits.float().masked_fill(~torch.from_numpy(legal).to(device), float("-inf"))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+
+[2026-12-08T11:27:02] command=bestofn device=cuda RESUMED (sd_neural 2.0)
+[2026-12-08T11:49:07] best-of-N n=6 N=128 tau=1.5: 720 inputs (1325s)
+[2026-12-08T11:58:37] best-of-N n=8 N=128 tau=1.5: 200 inputs (571s)
+[2026-12-08T12:17:26] best-of-N n=12 N=128 tau=1.5: 200 inputs (1128s)
+[2026-12-08T12:17:26] DONE

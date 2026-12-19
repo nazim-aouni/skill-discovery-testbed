@@ -1,0 +1,142 @@
+id: E006a
+name: tabular_rl_confirmatory_n4
+experiment: tabular_rl
+seed: 20261130
+cost_model: cmp+writes
+phi: inverse
+epsilon: 0.1
+gamma: 0.5
+smoothing: 0.01
+lr: 0.5
+t_max:
+  4: 40
+  5: 60
+  6: 80
+log_every: 10000
+question: 'Confirmatory (preregistered in EXPERIMENT_PLAN.md, Sec. C): does tabular
+  RL from the expert-imitation policy achieve useful skill discovery relative to R*_adapt
+  at n=4, and how does this depend on the learner''s state representation (history
+  vs knowledge), exploration temperature and KL weight?'
+runs:
+- name: n4_history_imitation_only
+  n: 4
+  state: history
+  init: imitation
+  tau: 1.0
+  beta: 0.0
+  episodes: 0
+  seeds:
+  - 0
+- name: n4_history_rl_tau1.0_beta0.0
+  n: 4
+  state: history
+  init: imitation
+  tau: 1.0
+  beta: 0.0
+  episodes: 100000
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+- name: n4_history_rl_tau1.0_beta0.01
+  n: 4
+  state: history
+  init: imitation
+  tau: 1.0
+  beta: 0.01
+  episodes: 100000
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+- name: n4_history_rl_tau2.0_beta0.0
+  n: 4
+  state: history
+  init: imitation
+  tau: 2.0
+  beta: 0.0
+  episodes: 100000
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+- name: n4_history_rl_tau2.0_beta0.01
+  n: 4
+  state: history
+  init: imitation
+  tau: 2.0
+  beta: 0.01
+  episodes: 100000
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+- name: n4_knowledge_imitation_only
+  n: 4
+  state: knowledge
+  init: imitation
+  tau: 1.0
+  beta: 0.0
+  episodes: 0
+  seeds:
+  - 0
+- name: n4_knowledge_rl_tau1.0_beta0.0
+  n: 4
+  state: knowledge
+  init: imitation
+  tau: 1.0
+  beta: 0.0
+  episodes: 100000
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+- name: n4_knowledge_rl_tau1.0_beta0.01
+  n: 4
+  state: knowledge
+  init: imitation
+  tau: 1.0
+  beta: 0.01
+  episodes: 100000
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+- name: n4_knowledge_rl_tau2.0_beta0.0
+  n: 4
+  state: knowledge
+  init: imitation
+  tau: 2.0
+  beta: 0.0
+  episodes: 100000
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+- name: n4_knowledge_rl_tau2.0_beta0.01
+  n: 4
+  state: knowledge
+  init: imitation
+  tau: 2.0
+  beta: 0.01
+  episodes: 100000
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4

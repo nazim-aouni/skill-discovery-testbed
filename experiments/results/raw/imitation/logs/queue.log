@@ -1,0 +1,61 @@
+[16:38:02] imit_M_s0: started on GPU 0 (started; 11.3 h left)
+[16:38:02] imit_M_s1: started on GPU 1 (started; 11.3 h left)
+[16:55:03] imit_M_s0: DONE on GPU 0 after 17 min -> exported imit_M_s0.zip
+[16:55:03] imit_M_s0: scoring started (CPU)
+[16:55:03] bestofn_M_s0: started on GPU 0 (started; 11.0 h left)
+[16:55:44] imit_M_s1: DONE on GPU 1 after 18 min -> exported imit_M_s1.zip
+[16:55:44] rl_M_t1_b0_s0: started on GPU 1 (started; 11.0 h left)
+[17:12:26] imit_M_s0: scored -> exports/imit_M_s0_scores.csv (zip refreshed)
+[17:12:26] imit_M_s1: scoring started (CPU)
+[17:15:26] bestofn_M_s0: DONE on GPU 0 after 20 min -> exported bestofn_M_s0.zip
+[17:15:26] rl_M_t1_b0.01_s0: started on GPU 0 (started; 10.7 h left)
+[17:29:48] imit_M_s1: scored -> exports/imit_M_s1_scores.csv (zip refreshed)
+[17:29:48] bestofn_M_s0: scoring started (CPU)
+[17:30:08] bestofn_M_s0: scored -> exports/bestofn_M_s0_scores.csv (zip refreshed)
+[17:42:09] rl_M_t1_b0_s0: DONE on GPU 1 after 46 min -> exported rl_M_t1_b0_s0.zip
+[17:42:09] rl_M_t1_b0_s0: scoring started (CPU)
+[17:42:09] rl_M_t2_b0_s0: started on GPU 1 (started; 10.2 h left)
+[17:58:51] rl_M_t1_b0.01_s0: DONE on GPU 0 after 43 min -> exported rl_M_t1_b0.01_s0.zip
+[17:58:51] rl_M_t2_b0.01_s0: started on GPU 0 (started; 9.9 h left)
+[18:03:33] rl_M_t1_b0_s0: scored -> exports/rl_M_t1_b0_s0_scores.csv (zip refreshed)
+[18:03:33] rl_M_t1_b0.01_s0: scoring started (CPU)
+[18:23:54] rl_M_t1_b0.01_s0: scored -> exports/rl_M_t1_b0.01_s0_scores.csv (zip refreshed)
+[18:47:56] rl_M_t2_b0_s0: DONE on GPU 1 after 66 min -> exported rl_M_t2_b0_s0.zip
+[18:47:56] rl_M_t2_b0_s0: scoring started (CPU)
+[18:47:56] rl_M_t1_b0_s1: started on GPU 1 (started; 9.1 h left)
+[19:01:37] rl_M_t2_b0.01_s0: DONE on GPU 0 after 63 min -> exported rl_M_t2_b0.01_s0.zip
+[19:01:37] rl_M_t1_b0.01_s1: started on GPU 0 (started; 8.9 h left)
+[19:08:39] rl_M_t2_b0_s0: scored -> exports/rl_M_t2_b0_s0_scores.csv (zip refreshed)
+[19:08:39] rl_M_t2_b0.01_s0: scoring started (CPU)
+[19:29:21] rl_M_t2_b0.01_s0: scored -> exports/rl_M_t2_b0.01_s0_scores.csv (zip refreshed)
+[19:36:03] rl_M_t1_b0_s1: DONE on GPU 1 after 48 min -> exported rl_M_t1_b0_s1.zip
+[19:36:03] rl_M_t1_b0_s1: scoring started (CPU)
+[19:36:03] rl_M_t2_b0_s1: started on GPU 1 (started; 8.3 h left)
+[19:50:44] rl_M_t1_b0.01_s1: DONE on GPU 0 after 49 min -> exported rl_M_t1_b0.01_s1.zip
+[19:50:44] rl_M_t2_b0.01_s1: started on GPU 0 (started; 8.1 h left)
+[19:57:06] rl_M_t1_b0_s1: scored -> exports/rl_M_t1_b0_s1_scores.csv (zip refreshed)
+[19:57:06] rl_M_t1_b0.01_s1: scoring started (CPU)
+[20:17:48] rl_M_t1_b0.01_s1: scored -> exports/rl_M_t1_b0.01_s1_scores.csv (zip refreshed)
+[20:42:49] rl_M_t2_b0_s1: DONE on GPU 1 after 67 min -> exported rl_M_t2_b0_s1.zip
+[20:42:49] rl_M_t2_b0_s1: scoring started (CPU)
+[20:42:49] rl_M_t1_b0_s2: started on GPU 1 (started; 7.2 h left)
+[20:55:31] rl_M_t2_b0.01_s1: DONE on GPU 0 after 65 min -> exported rl_M_t2_b0.01_s1.zip
+[20:55:31] rl_M_t1_b0.01_s2: started on GPU 0 (started; 7.0 h left)
+[21:03:33] rl_M_t2_b0_s1: scored -> exports/rl_M_t2_b0_s1_scores.csv (zip refreshed)
+[21:03:33] rl_M_t2_b0.01_s1: scoring started (CPU)
+[21:24:15] rl_M_t2_b0.01_s1: scored -> exports/rl_M_t2_b0.01_s1_scores.csv (zip refreshed)
+[21:30:16] rl_M_t1_b0_s2: DONE on GPU 1 after 47 min -> exported rl_M_t1_b0_s2.zip
+[21:30:16] rl_M_t1_b0_s2: scoring started (CPU)
+[21:30:16] rl_M_t2_b0_s2: started on GPU 1 (started; 6.4 h left)
+[21:44:58] rl_M_t1_b0.01_s2: DONE on GPU 0 after 49 min -> exported rl_M_t1_b0.01_s2.zip
+[21:44:58] rl_M_t2_b0.01_s2: started on GPU 0 (started; 6.2 h left)
+[21:50:20] rl_M_t1_b0_s2: scored -> exports/rl_M_t1_b0_s2_scores.csv (zip refreshed)
+[21:50:20] rl_M_t1_b0.01_s2: scoring started (CPU)
+[22:11:01] rl_M_t1_b0.01_s2: scored -> exports/rl_M_t1_b0.01_s2_scores.csv (zip refreshed)
+[22:36:42] rl_M_t2_b0_s2: DONE on GPU 1 after 66 min -> exported rl_M_t2_b0_s2.zip
+[22:36:42] rl_M_t2_b0_s2: scoring started (CPU)
+[22:47:03] rl_M_t2_b0.01_s2: DONE on GPU 0 after 62 min -> exported rl_M_t2_b0.01_s2.zip
+[22:50:44] rl_M_t2_b0_s2: scored -> exports/rl_M_t2_b0_s2_scores.csv (zip refreshed)
+[22:50:44] rl_M_t2_b0.01_s2: scoring started (CPU)
+[23:02:06] rl_M_t2_b0.01_s2: scored -> exports/rl_M_t2_b0.01_s2_scores.csv (zip refreshed)
+[23:02:06] queue finished: imit_M_s0=done, imit_M_s1=done, bestofn_M_s0=done, rl_M_t1_b0_s0=done, rl_M_t1_b0.01_s0=done, rl_M_t2_b0_s0=done, rl_M_t2_b0.01_s0=done, rl_M_t1_b0_s1=done, rl_M_t1_b0.01_s1=done, rl_M_t2_b0_s1=done, rl_M_t2_b0.01_s1=done, rl_M_t1_b0_s2=done, rl_M_t1_b0.01_s2=done, rl_M_t2_b0_s2=done, rl_M_t2_b0.01_s2=done

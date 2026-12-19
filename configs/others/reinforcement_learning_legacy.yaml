@@ -1,0 +1,13 @@
+# N4: GRPO-style RL from an N1 checkpoint. tau, beta, seed and init_checkpoint
+# are set per run on the command line (--override).
+seed: 0
+init_checkpoint: REPLACE
+cost_model: cmp+writes
+phi: inverse
+t_max: {4: 40, 5: 60, 6: 80, 7: 100, 8: 120}
+eval_batch: 240
+eval:
+  - {name: n5_all, n: 5}
+  - {name: n6_all, n: 6}
+rl: {lr: 0.00002, iterations: 400, n_values: [5, 6], inputs_per_iter: 16, group: 8,
+     tau: 1.0, beta: 0.02, log_every: 10, eval_every: 100}

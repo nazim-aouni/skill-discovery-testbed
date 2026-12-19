@@ -1,0 +1,95 @@
+[2026-12-04T16:38:03] command=imitate device=cuda new run (sd_neural 2.0)
+[2026-12-04T16:38:06] split n=4: train 24, heldout 0, ood 0
+[2026-12-04T16:38:06] split n=5: train 120, heldout 0, ood 0
+[2026-12-04T16:38:06] split n=6: train 576, heldout 144, ood 0
+[2026-12-04T16:38:06] split n=7: train 4032, heldout 1008, ood 0
+[2026-12-04T16:38:06] split n=8: train 10000, heldout 1000, ood 0
+[2026-12-04T16:38:06] split n=9: train 10000, heldout 1000, ood 0
+[2026-12-04T16:38:06] split n=10: train 10000, heldout 1000, ood 0
+[2026-12-04T16:38:06] split n=11: train 10000, heldout 1000, ood 0
+[2026-12-04T16:38:06] split n=12: train 10000, heldout 1000, ood 0
+[2026-12-04T16:38:06] split n=16: train 0, heldout 0, ood 1000
+[2026-12-04T16:38:06] split n=24: train 0, heldout 0, ood 500
+[2026-12-04T16:38:06] parameters: 4768768 (vocab 58, N_ABS 24, precision torch.float16)
+[2026-12-04T16:38:06]   n=4: 24 inputs x 4 experts (0s)
+[2026-12-04T16:38:06]   n=5: 120 inputs x 4 experts (0s)
+[2026-12-04T16:38:06]   n=6: 576 inputs x 4 experts (0s)
+[2026-12-04T16:38:07]   n=7: 4032 inputs x 4 experts (1s)
+[2026-12-04T16:38:08]   n=8: 10000 inputs x 4 experts (2s)
+[2026-12-04T16:38:11]   n=9: 10000 inputs x 4 experts (4s)
+[2026-12-04T16:38:13]   n=10: 10000 inputs x 4 experts (7s)
+[2026-12-04T16:38:16]   n=11: 10000 inputs x 4 experts (10s)
+[2026-12-04T16:38:20]   n=12: 10000 inputs x 4 experts (14s)
+[2026-12-04T16:38:20] imitation data: 219008 sequences, 45784338 tokens, max len 440, mean len 209, hash cdf29aee04cf0aaa
+[2026-12-04T16:38:34] step 100/6000 loss 1.75282 (ema 2.40835) lr 1.69e-04 13s elapsed, eta 12.8 min
+[2026-12-04T16:38:47] step 200/6000 loss 0.41835 (ema 0.96501) lr 4.58e-04 26s elapsed, eta 12.5 min
+[2026-12-04T16:39:01] step 300/6000 loss 0.13283 (ema 0.30708) lr 6.00e-04 39s elapsed, eta 12.5 min
+[2026-12-04T16:39:14] step 400/6000 loss 0.06708 (ema 0.11784) lr 6.00e-04 52s elapsed, eta 12.2 min
+[2026-12-04T16:39:27] step 500/6000 loss 0.04247 (ema 0.05565) lr 5.98e-04 66s elapsed, eta 12.1 min
+[2026-12-04T16:39:41] step 600/6000 loss 0.04255 (ema 0.04289) lr 5.96e-04 80s elapsed, eta 12.0 min
+[2026-12-04T16:39:55] step 700/6000 loss 0.03175 (ema 0.02922) lr 5.93e-04 94s elapsed, eta 11.8 min
+[2026-12-04T16:40:08] step 800/6000 loss 0.01641 (ema 0.02538) lr 5.89e-04 107s elapsed, eta 11.6 min
+[2026-12-04T16:40:22] step 900/6000 loss 0.02041 (ema 0.02251) lr 5.84e-04 121s elapsed, eta 11.4 min
+[2026-12-04T16:40:36] step 1000/6000 loss 0.02186 (ema 0.02637) lr 5.78e-04 135s elapsed, eta 11.2 min
+[2026-12-04T16:40:50] step 1100/6000 loss 0.01287 (ema 0.01801) lr 5.71e-04 149s elapsed, eta 11.0 min
+[2026-12-04T16:41:04] step 1200/6000 loss 0.01909 (ema 0.01865) lr 5.64e-04 162s elapsed, eta 10.8 min
+[2026-12-04T16:41:18] step 1300/6000 loss 0.01558 (ema 0.01518) lr 5.55e-04 177s elapsed, eta 10.7 min
+[2026-12-04T16:41:32] step 1400/6000 loss 0.01664 (ema 0.02062) lr 5.46e-04 191s elapsed, eta 10.5 min
+[2026-12-04T16:41:47] step 1500/6000 loss 0.01241 (ema 0.01419) lr 5.37e-04 205s elapsed, eta 10.3 min
+[2026-12-04T16:42:01] step 1600/6000 loss 0.01114 (ema 0.01384) lr 5.26e-04 220s elapsed, eta 10.1 min
+[2026-12-04T16:42:15] step 1700/6000 loss 0.01082 (ema 0.01521) lr 5.15e-04 234s elapsed, eta 9.9 min
+[2026-12-04T16:42:30] step 1800/6000 loss 0.00753 (ema 0.01189) lr 5.03e-04 249s elapsed, eta 9.7 min
+[2026-12-04T16:42:44] step 1900/6000 loss 0.00793 (ema 0.01209) lr 4.91e-04 263s elapsed, eta 9.5 min
+[2026-12-04T16:42:59] step 2000/6000 loss 0.00929 (ema 0.01392) lr 4.78e-04 277s elapsed, eta 9.2 min
+[2026-12-04T16:43:13] step 2100/6000 loss 0.01940 (ema 0.01118) lr 4.64e-04 291s elapsed, eta 9.0 min
+[2026-12-04T16:43:27] step 2200/6000 loss 0.00968 (ema 0.01153) lr 4.50e-04 306s elapsed, eta 8.8 min
+[2026-12-04T16:43:41] step 2300/6000 loss 0.01009 (ema 0.01227) lr 4.35e-04 319s elapsed, eta 8.6 min
+[2026-12-04T16:43:55] step 2400/6000 loss 0.03026 (ema 0.01100) lr 4.20e-04 334s elapsed, eta 8.3 min
+[2026-12-04T16:44:09] step 2500/6000 loss 0.01739 (ema 0.01229) lr 4.05e-04 348s elapsed, eta 8.1 min
+[2026-12-04T16:44:23] step 2600/6000 loss 0.01131 (ema 0.01096) lr 3.89e-04 362s elapsed, eta 7.9 min
+[2026-12-04T16:44:37] step 2700/6000 loss 0.01082 (ema 0.01040) lr 3.73e-04 376s elapsed, eta 7.7 min
+[2026-12-04T16:44:52] step 2800/6000 loss 0.01396 (ema 0.01226) lr 3.57e-04 390s elapsed, eta 7.4 min
+[2026-12-04T16:45:06] step 2900/6000 loss 0.01111 (ema 0.01090) lr 3.41e-04 405s elapsed, eta 7.2 min
+[2026-12-04T16:45:20] step 3000/6000 loss 0.00790 (ema 0.01043) lr 3.25e-04 419s elapsed, eta 7.0 min
+[2026-12-04T16:45:34] step 3100/6000 loss 0.01025 (ema 0.00985) lr 3.08e-04 433s elapsed, eta 6.8 min
+[2026-12-04T16:45:49] step 3200/6000 loss 0.01694 (ema 0.01047) lr 2.92e-04 448s elapsed, eta 6.5 min
+[2026-12-04T16:46:03] step 3300/6000 loss 0.02201 (ema 0.01125) lr 2.75e-04 462s elapsed, eta 6.3 min
+[2026-12-04T16:46:17] step 3400/6000 loss 0.00946 (ema 0.01143) lr 2.59e-04 476s elapsed, eta 6.1 min
+[2026-12-04T16:46:32] step 3500/6000 loss 0.00897 (ema 0.01060) lr 2.42e-04 491s elapsed, eta 5.8 min
+[2026-12-04T16:46:46] step 3600/6000 loss 0.00895 (ema 0.01017) lr 2.26e-04 505s elapsed, eta 5.6 min
+[2026-12-04T16:47:00] step 3700/6000 loss 0.00785 (ema 0.00998) lr 2.10e-04 519s elapsed, eta 5.4 min
+[2026-12-04T16:47:15] step 3800/6000 loss 0.01035 (ema 0.00976) lr 1.95e-04 533s elapsed, eta 5.1 min
+[2026-12-04T16:47:29] step 3900/6000 loss 0.01431 (ema 0.00986) lr 1.79e-04 548s elapsed, eta 4.9 min
+[2026-12-04T16:47:43] step 4000/6000 loss 0.01394 (ema 0.01093) lr 1.64e-04 562s elapsed, eta 4.7 min
+[2026-12-04T16:47:57] step 4100/6000 loss 0.02858 (ema 0.01031) lr 1.50e-04 576s elapsed, eta 4.4 min
+[2026-12-04T16:48:11] step 4200/6000 loss 0.00798 (ema 0.01009) lr 1.36e-04 590s elapsed, eta 4.2 min
+[2026-12-04T16:48:26] step 4300/6000 loss 0.00759 (ema 0.00960) lr 1.22e-04 605s elapsed, eta 4.0 min
+[2026-12-04T16:48:40] step 4400/6000 loss 0.00881 (ema 0.00967) lr 1.09e-04 619s elapsed, eta 3.8 min
+[2026-12-04T16:48:55] step 4500/6000 loss 0.00844 (ema 0.00962) lr 9.67e-05 633s elapsed, eta 3.5 min
+[2026-12-04T16:49:09] step 4600/6000 loss 0.00848 (ema 0.00957) lr 8.49e-05 647s elapsed, eta 3.3 min
+[2026-12-04T16:49:23] step 4700/6000 loss 0.01183 (ema 0.00959) lr 7.37e-05 662s elapsed, eta 3.1 min
+[2026-12-04T16:49:37] step 4800/6000 loss 0.00795 (ema 0.00949) lr 6.32e-05 676s elapsed, eta 2.8 min
+[2026-12-04T16:49:51] step 4900/6000 loss 0.00861 (ema 0.00960) lr 5.34e-05 690s elapsed, eta 2.6 min
+[2026-12-04T16:50:05] step 5000/6000 loss 0.00888 (ema 0.00934) lr 4.43e-05 704s elapsed, eta 2.3 min
+[2026-12-04T16:50:20] step 5100/6000 loss 0.00878 (ema 0.00934) lr 3.61e-05 718s elapsed, eta 2.1 min
+[2026-12-04T16:50:34] step 5200/6000 loss 0.00800 (ema 0.00930) lr 2.86e-05 733s elapsed, eta 1.9 min
+[2026-12-04T16:50:49] step 5300/6000 loss 0.00727 (ema 0.00896) lr 2.20e-05 748s elapsed, eta 1.6 min
+[2026-12-04T16:51:03] step 5400/6000 loss 0.01094 (ema 0.00957) lr 1.62e-05 762s elapsed, eta 1.4 min
+[2026-12-04T16:51:17] step 5500/6000 loss 0.00813 (ema 0.00924) lr 1.13e-05 776s elapsed, eta 1.2 min
+[2026-12-04T16:51:32] step 5600/6000 loss 0.00759 (ema 0.00919) lr 7.23e-06 791s elapsed, eta 0.9 min
+[2026-12-04T16:51:46] step 5700/6000 loss 0.00679 (ema 0.00911) lr 4.07e-06 805s elapsed, eta 0.7 min
+[2026-12-04T16:52:00] step 5800/6000 loss 0.00675 (ema 0.00997) lr 1.81e-06 819s elapsed, eta 0.5 min
+[2026-12-04T16:52:14] step 5900/6000 loss 0.01089 (ema 0.00967) lr 4.49e-07 833s elapsed, eta 0.2 min
+[2026-12-04T16:52:28] step 6000/6000 loss 0.00730 (ema 0.00937) lr 2.45e-09 847s elapsed, eta 0.0 min
+[2026-12-04T16:52:28] training finished; model.pt saved
+[2026-12-04T16:52:29] eval[final] n4_all (n=4, all, 24 inputs): R=0.06275 valid=0.833 (1s)
+[2026-12-04T16:52:29] eval[final] n5_all (n=5, all, 120 inputs): R=0.05712 valid=1.000 (1s)
+[2026-12-04T16:52:34] eval[final] n6_all (n=6, all, 720 inputs): R=0.03802 valid=1.000 (4s)
+[2026-12-04T16:52:35] eval[final] n6_iid (n=6, heldout, 144 inputs): R=0.03839 valid=1.000 (1s)
+[2026-12-04T16:52:44] eval[final] n7_iid (n=7, heldout, 1008 inputs): R=0.02921 valid=1.000 (8s)
+[2026-12-04T16:52:55] eval[final] n8_iid (n=8, heldout, 1000 inputs): R=0.02189 valid=1.000 (11s)
+[2026-12-04T16:53:11] eval[final] n10_iid (n=10, heldout, 1000 inputs): R=0.01393 valid=1.000 (17s)
+[2026-12-04T16:53:34] eval[final] n12_iid (n=12, heldout, 1000 inputs): R=0.00950 valid=1.000 (23s)
+[2026-12-04T16:54:31] eval[final] n16_ood (n=16, ood, 1000 inputs): R=0.00022 valid=0.034 (57s)
+[2026-12-04T16:55:33] eval[final] n24_ood (n=24, ood, 500 inputs): R=0.00000 valid=0.000 (62s)
+[2026-12-04T16:55:33] DONE

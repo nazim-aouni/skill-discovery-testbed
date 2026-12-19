@@ -1,0 +1,5 @@
+hidden_algorithm,exact_matches,exact_matches_inside_closure,exact_matches_outside_closure,closest_distance_excluding_closure_coincidences,closest_source,closest_input,closest_output_distance_to_closure
+quick_lomuto,0,0,0,0.5385,Exp2/3 sample pool tau=1.5 (n6_all),6 4 1 2 3 5,0.0476
+quick_hoare,0,0,0,0.5769,Exp2/3 sample pool tau=0.2 (n6_all),3 5 6 2 4 1,0.0
+heap,0,0,0,0.6269,Exp2/3 sample pool tau=1.5 (n6_all),6 4 5 2 1 3,0.12
+shell,6,6,0,0.0588,Exp1 greedy seed 0 (n5_all),1 5 4 3 2,0.0

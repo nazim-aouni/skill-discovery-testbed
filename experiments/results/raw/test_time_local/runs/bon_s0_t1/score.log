@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\sortenv\discovery_metrics.py", line 335, in <module>
+    main()
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\sortenv\discovery_metrics.py", line 327, in main
+    part = (score_bestofn(run / "bestofn.json", a.N, s, a.benchmark, a.workers) if a.bestofn
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\sortenv\discovery_metrics.py", line 282, in score_bestofn
+    **aggregate(recs, n, s, bm, all_orders)}
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\sortenv\discovery_metrics.py", line 195, in aggregate
+    r_bench = adaptive_benchmark(n, s.depth(n), s.cost_model, s.phi)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\sortenv\adaptive.py", line 49, in adaptive_benchmark
+    children.append({})
+MemoryError

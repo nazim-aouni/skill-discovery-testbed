@@ -1,0 +1,15 @@
+[17:21:57] bon_s0_t0.9: started on GPU 0 (started; 1000.0 h left)
+[10:44:41] bon_s0_t1: started on GPU 0 (started; 1000.0 h left)
+[11:25:42] bon_s0_t1: DONE on GPU 0 after 41 min -> exported bon_s0_t1.zip
+[11:25:42] bon_s0_t1: scoring started (CPU)
+[11:25:42] bon_s0_t1.5: started on GPU 0 (started; 999.3 h left)
+[11:26:02] bon_s0_t1.5: FAILED (exit 1); see C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\experiments\E009_exp23_test_time__20261207T162157Z\runs\bon_s0_t1.5\console.log
+[11:26:02] bon_s0_t2: started on GPU 0 (started; 999.3 h left)
+[11:26:32] bon_s0_t1: scoring failed (exit 1); see score.log
+[11:26:55] bon_s0_t1.5: started on GPU 0 (failed; 1000.0 h left)
+[12:17:36] bon_s0_t1.5: DONE on GPU 0 after 51 min -> exported bon_s0_t1.5.zip
+[12:17:36] bon_s0_t1.5: scoring started (CPU)
+[12:17:36] bon_s0_t2: started on GPU 0 (started; 999.2 h left)
+[12:17:56] bon_s0_t2: FAILED (exit 1); see C:\Users\Nazne\Free Research\Transcendence\skill_discovery\envs\sorting\experiments\E009_exp23_test_time__20261207T162157Z\runs\bon_s0_t2\console.log
+[12:18:47] bon_s0_t1.5: scored -> exports/bon_s0_t1.5_discovery_metrics.csv (zip refreshed)
+[12:18:47] queue finished: bon_s0_t1.5=done, bon_s0_t2=failed

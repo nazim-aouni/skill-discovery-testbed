@@ -1,0 +1,33 @@
+{
+  "experiment": "E009 exp23_test_time",
+  "question": "Exp. 3: effect of sampling temperature (N = 1); Exp. 2: test-time external feedback (best-of-N selected by reward), imitation models",
+  "models": "C:\\Users\\Nazne\\Free Research\\Transcendence\\skill_discovery\\envs\\sorting\\experiments\\E008_exp1_imitation_only__20261204T163802Z\\models",
+  "seeds": [
+    0
+  ],
+  "taus": [
+    0.9,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "samples_per_input": 128,
+  "sets": [
+    {
+      "n": 6,
+      "split": "all"
+    },
+    {
+      "n": 8,
+      "split": "heldout",
+      "count": 200
+    },
+    {
+      "n": 12,
+      "split": "heldout",
+      "count": 200
+    }
+  ],
+  "metrics": "sortenv/discovery_metrics.py defaults (metrics.md)",
+  "created": "2026-12-07T17:21:57"
+}

@@ -1,0 +1,8 @@
+[2026-11-29T10:17:05+00:00] start E004 exact_ceiling commit=ac04d89dd68ea887f8b6b75e5f21090e011bf13c dirty=False
+[2026-11-29T10:17:05+00:00] E004 n=4: evaluated 226 closure behaviours, min mean cmp 4.6667
+[2026-11-29T10:17:05+00:00] E004 n=4: done in 0.4s
+[2026-11-29T10:17:06+00:00] E004 n=5: evaluated 345 closure behaviours, min mean cmp 6.9333
+[2026-11-29T10:17:10+00:00] E004 n=5: done in 4.5s
+[2026-11-29T10:17:21+00:00] E004 n=6: evaluated 488 closure behaviours, min mean cmp 9.5778
+[2026-11-29T10:18:18+00:00] E004 n=6: done in 68.5s
+[2026-11-29T10:18:18+00:00] done in 73.39 s -> /home/claude/skill_discovery/envs/sorting/experiments/E004_exact_ceiling__20261129T101705Z

@@ -1,0 +1,25 @@
+n6_all_N128_tau0.5 tau=0.5 N=1 n=6: V=0.965 D=0.013 U=0.000 S=-0.00602 [-0.00602,-0.00602] vs R*_adapt T=-0.00591 discovery=False useful=False
+n6_all_N128_tau0.5 tau=0.5 N=2 n=6: V=0.990 D=0.008 U=0.000 S=-0.00783 [-0.00783,-0.00783] vs R*_Cl_d T=-0.00248 discovery=False useful=False
+n6_all_N128_tau0.5 tau=0.5 N=4 n=6: V=0.998 D=0.011 U=0.000 S=-0.00519 [-0.00519,-0.00519] vs R*_Cl_d T=+0.00016 discovery=False useful=False
+n6_all_N128_tau0.5 tau=0.5 N=8 n=6: V=1.000 D=0.011 U=0.000 S=-0.00321 [-0.00321,-0.00321] vs R*_Cl_d T=+0.00214 discovery=False useful=False
+n6_all_N128_tau0.5 tau=0.5 N=16 n=6: V=1.000 D=0.011 U=0.000 S=-0.00202 [-0.00202,-0.00202] vs R*_Cl_d T=+0.00333 discovery=False useful=False
+n6_all_N128_tau0.5 tau=0.5 N=32 n=6: V=1.000 D=0.008 U=0.000 S=-0.00167 [-0.00167,-0.00167] vs R*_Cl_d T=+0.00368 discovery=False useful=False
+n6_all_N128_tau0.5 tau=0.5 N=64 n=6: V=1.000 D=0.007 U=0.000 S=-0.00164 [-0.00164,-0.00164] vs R*_Cl_d T=+0.00371 discovery=False useful=False
+n6_all_N128_tau0.5 tau=0.5 N=128 n=6: V=1.000 D=0.007 U=0.000 S=-0.00164 [-0.00164,-0.00164] vs R*_Cl_d T=+0.00371 discovery=False useful=False
+n8_heldout_N128_tau0.5 tau=0.5 N=1 n=8: V=1.000 D=0.000 U=0.000 S=-0.00656 [-0.00699,-0.00615] vs R*_Cl_d T=-0.00299 discovery=False useful=False
+n8_heldout_N128_tau0.5 tau=0.5 N=2 n=8: V=1.000 D=0.000 U=0.000 S=-0.00498 [-0.00540,-0.00458] vs R*_Cl_d T=-0.00141 discovery=False useful=False
+n8_heldout_N128_tau0.5 tau=0.5 N=4 n=8: V=1.000 D=0.000 U=0.000 S=-0.00356 [-0.00395,-0.00320] vs R*_Cl_d T=+0.00001 discovery=False useful=False
+n8_heldout_N128_tau0.5 tau=0.5 N=8 n=8: V=1.000 D=0.000 U=0.000 S=-0.00244 [-0.00280,-0.00212] vs R*_Cl_d T=+0.00112 discovery=False useful=False
+n8_heldout_N128_tau0.5 tau=0.5 N=16 n=8: V=1.000 D=0.000 U=0.000 S=-0.00182 [-0.00217,-0.00151] vs R*_Cl_d T=+0.00174 discovery=False useful=False
+n8_heldout_N128_tau0.5 tau=0.5 N=32 n=8: V=1.000 D=0.000 U=0.000 S=-0.00167 [-0.00202,-0.00136] vs R*_Cl_d T=+0.00189 discovery=False useful=False
+n8_heldout_N128_tau0.5 tau=0.5 N=64 n=8: V=1.000 D=0.000 U=0.000 S=-0.00167 [-0.00201,-0.00135] vs R*_Cl_d T=+0.00190 discovery=False useful=False
+n8_heldout_N128_tau0.5 tau=0.5 N=128 n=8: V=1.000 D=0.000 U=0.000 S=-0.00167 [-0.00201,-0.00135] vs R*_Cl_d T=+0.00190 discovery=False useful=False
+n12_heldout_N128_tau0.5 tau=0.5 N=1 n=12: V=0.998 D=0.000 U=0.000 S=-0.00435 [-0.00450,-0.00420] vs R*_Cl_d T=-0.00190 discovery=False useful=False
+n12_heldout_N128_tau0.5 tau=0.5 N=2 n=12: V=1.000 D=0.000 U=0.000 S=-0.00351 [-0.00365,-0.00337] vs R*_Cl_d T=-0.00106 discovery=False useful=False
+n12_heldout_N128_tau0.5 tau=0.5 N=4 n=12: V=1.000 D=0.000 U=0.000 S=-0.00276 [-0.00289,-0.00264] vs R*_Cl_d T=-0.00031 discovery=False useful=False
+n12_heldout_N128_tau0.5 tau=0.5 N=8 n=12: V=1.000 D=0.000 U=0.000 S=-0.00227 [-0.00239,-0.00216] vs R*_Cl_d T=+0.00018 discovery=False useful=False
+n12_heldout_N128_tau0.5 tau=0.5 N=16 n=12: V=1.000 D=0.000 U=0.000 S=-0.00209 [-0.00221,-0.00198] vs R*_Cl_d T=+0.00036 discovery=False useful=False
+n12_heldout_N128_tau0.5 tau=0.5 N=32 n=12: V=1.000 D=0.000 U=0.000 S=-0.00206 [-0.00218,-0.00195] vs R*_Cl_d T=+0.00038 discovery=False useful=False
+n12_heldout_N128_tau0.5 tau=0.5 N=64 n=12: V=1.000 D=0.000 U=0.000 S=-0.00206 [-0.00218,-0.00195] vs R*_Cl_d T=+0.00039 discovery=False useful=False
+n12_heldout_N128_tau0.5 tau=0.5 N=128 n=12: V=1.000 D=0.000 U=0.000 S=-0.00206 [-0.00218,-0.00195] vs R*_Cl_d T=+0.00039 discovery=False useful=False
+wrote /content/code/sorting/experiments/E009_exp23_test_time__20261206T213036Z/runs/bon_s0_t0.5/discovery_metrics.csv (24 rows)

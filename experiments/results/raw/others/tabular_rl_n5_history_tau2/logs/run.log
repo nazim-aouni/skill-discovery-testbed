@@ -1,0 +1,12 @@
+[2026-11-29T10:59:54+00:00] start E006b2 tabular_rl_confirmatory_n5_history_tau2_25k commit=c9cc4f6afd48051ec317aa69a739d3770fddac60 dirty=False
+[2026-11-29T11:01:13+00:00] n5_history_rl_tau2.0_beta0.0 seed 0: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (76.2s)
+[2026-11-29T11:02:31+00:00] n5_history_rl_tau2.0_beta0.0 seed 1: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (77.6s)
+[2026-11-29T11:03:53+00:00] n5_history_rl_tau2.0_beta0.0 seed 2: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (81.4s)
+[2026-11-29T11:05:09+00:00] n5_history_rl_tau2.0_beta0.0 seed 3: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (76.0s)
+[2026-11-29T11:06:24+00:00] n5_history_rl_tau2.0_beta0.0 seed 4: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (74.9s)
+[2026-11-29T11:07:47+00:00] n5_history_rl_tau2.0_beta0.01 seed 0: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (82.7s)
+[2026-11-29T11:09:09+00:00] n5_history_rl_tau2.0_beta0.01 seed 1: R=0.05924 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (81.0s)
+[2026-11-29T11:10:28+00:00] n5_history_rl_tau2.0_beta0.01 seed 2: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (79.1s)
+[2026-11-29T11:11:49+00:00] n5_history_rl_tau2.0_beta0.01 seed 3: R=0.05979 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (80.6s)
+[2026-11-29T11:13:09+00:00] n5_history_rl_tau2.0_beta0.01 seed 4: R=0.05924 obs=0.06165 opt=0.07985 cov1=0.00 valid=1.00 (79.6s)
+[2026-11-29T11:13:09+00:00] done in 794.36 s -> /home/claude/skill_discovery/envs/sorting/experiments/E006b2_tabular_rl_confirmatory_n5_history_tau2_25k__20261129T105954Z

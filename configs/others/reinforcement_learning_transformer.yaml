@@ -1,0 +1,39 @@
+# N4 v2: GRPO-style RL from an N1v2 checkpoint. Environment settings (n_abs, t_max, cost model)
+# and the input splits are taken from the imitation run of init_checkpoint.
+# tau, beta, seed and init_checkpoint are set per run with --override, e.g.
+#   python models/training/sd_neural.py rl --config configs/others/reinforcement_learning_transformer.yaml --out <dir> \
+#     --override init_checkpoint=<imitation_dir>/model.pt seed=1 rl.tau=2 rl.beta=0
+seed: 0
+init_checkpoint: REPLACE
+precision: auto
+eval_batch: 128
+eval_start:                    # before RL (also = the imitation policy on these sets)
+  - {name: n6_all,  n: 6,  split: all}
+  - {name: n8_iid,  n: 8,  split: heldout}
+  - {name: n12_iid, n: 12, split: heldout}
+eval_mid:                      # every eval_every iterations (cheap sets only)
+  - {name: n6_all,  n: 6,  split: all}
+  - {name: n8_iid,  n: 8,  split: heldout}
+eval:                          # final
+  - {name: n4_all,  n: 4,  split: all}
+  - {name: n5_all,  n: 5,  split: all}
+  - {name: n6_all,  n: 6,  split: all}
+  - {name: n6_iid,  n: 6,  split: heldout}
+  - {name: n8_iid,  n: 8,  split: heldout}
+  - {name: n10_iid, n: 10, split: heldout}
+  - {name: n12_iid, n: 12, split: heldout}
+  - {name: n16_ood, n: 16, split: ood, count: 1000, batch: 64}
+  - {name: n24_ood, n: 24, split: ood, count: 500,  batch: 32}
+rl:
+  lr: 0.00002
+  iterations: 1000
+  n_values: [6, 8, 10, 12]     # RL only on training lengths, inputs from the TRAIN split
+  inputs_per_iter: 16
+  group: 8                     # samples per input; advantages are standardized within the group
+  tau: 1.0                     # exploration temperature (sampling and log-probs)
+  beta: 0.01                   # KL weight to the imitation policy
+  micro_batch: 32
+  shift_augment: true
+  log_every: 10
+  eval_every: 250
+  ckpt_every: 25

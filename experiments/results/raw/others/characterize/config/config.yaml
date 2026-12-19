@@ -1,0 +1,15 @@
+id: E007
+name: characterize
+experiment: characterize
+question: >
+  What do the knowledge-indexed RL policies (tau=1, beta=0, seed 0) actually do?
+  Deterministic re-training with the E006 seeds, saving greedy trajectories.
+seed: 20261130
+cost_model: cmp+writes
+phi: inverse
+smoothing: 0.01
+lr: 0.5
+t_max: {4: 40, 5: 60, 6: 80}
+runs:
+  - {name: n4_knowledge_tau1_beta0_s0, n: 4, state: knowledge, tau: 1.0, beta: 0.0, episodes: 100000, seed: 0}
+  - {name: n5_knowledge_tau1_beta0_s0, n: 5, state: knowledge, tau: 1.0, beta: 0.0, episodes: 100000, seed: 0}

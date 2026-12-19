@@ -1,0 +1,9 @@
+[2026-11-29T10:01:48+00:00] start E005b tabular_rl_exploratory_smoothing commit=664a28de1bae13e6aaf8b667ed66b591598d3757 dirty=False
+[2026-11-29T10:02:27+00:00] n4_imit_lam0.1_tau1.0_beta0.0 seed 0: R=0.09463 obs=0.09620 opt=0.11353 cov1=0.00 valid=1.00 (39.3s)
+[2026-11-29T10:03:19+00:00] n4_imit_lam0.1_tau1.0_beta0.01 seed 0: R=0.09967 obs=0.09620 opt=0.11353 cov1=0.00 valid=1.00 (52.3s)
+[2026-11-29T10:06:00+00:00] n4_imit_lam0.1_tau2.0_beta0.0 seed 0: R=0.05103 obs=0.09620 opt=0.11353 cov1=0.00 valid=0.42 (160.3s)
+[2026-11-29T10:07:23+00:00] n4_imit_lam0.1_tau2.0_beta0.01 seed 0: R=0.09620 obs=0.09620 opt=0.11353 cov1=0.00 valid=1.00 (83.6s)
+[2026-11-29T10:08:06+00:00] n4_imit_lam0.3_tau1.0_beta0.0 seed 0: R=0.09435 obs=0.09620 opt=0.11353 cov1=0.00 valid=1.00 (43.3s)
+[2026-11-29T10:09:04+00:00] n4_imit_lam0.3_tau1.0_beta0.01 seed 0: R=0.09620 obs=0.09620 opt=0.11353 cov1=0.00 valid=1.00 (58.0s)
+[2026-11-29T10:12:29+00:00] n4_imit_lam0.3_tau2.0_beta0.0 seed 0: R=0.00076 obs=0.09620 opt=0.11353 cov1=0.04 valid=0.04 (204.1s)
+[2026-11-29T10:14:56+00:00] n4_imit_lam0.3_tau2.0_beta0.01 seed 0: R=0.09481 obs=0.09620 opt=0.11353 cov1=0.00 valid=1.00 (147.1s)
