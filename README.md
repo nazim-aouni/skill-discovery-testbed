@@ -2,7 +2,7 @@
 
 This repository contains the sorting environment, learner scripts, configurations and saved results for the study of skill discovery as a mode of transcendence. The study asks when a learner produces useful behavior outside the closure of the experts' skills.
 
-## The three experiments
+## The main experiments
 
 1. **Imitation alone** uses greedy decoding of a transformer trained on expert trajectories.
 2. **Test-time feedback** selects the highest-reward trajectory from N samples of the imitation model.
